@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <header class="title_section">
+        <img src="assets/images/Word chaos image.png" alt="Word Rescue" class="title_image">
+        <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    </header>
+    <h2>Register</h2>
+    <div class="authentication_container">
+        
+        <form action="/register" method="POST" onsubmit="registerUser(); return false;">
+            <div class="input_box">
+                <input type="text" id="username" name="username" placeholder="Username" required>
+            </div></br>        
+            <div class="input_box">
+                <input type="email" id="email" name="email" placeholder="Email" required>
+            </div></br>
+            <div class="input_box">
+                <input type="password" id="password" name="password" placeholder="Password" required>
+                <i class="fa fa-eye togglePassword" onclick="togglePassword('password', this)"></i>
+            </div></br>
+
+            <!-- Password strength checker-->
+            <ul class="password-check">
+                <li id="length" class="invalid">At least 8 characters</li>
+                <li id="uppercase" class="invalid">At least one uppercase letter (A-Z)</li>
+                <li id="lowercase" class="invalid">At least one lowercase letter (a-z)</li>
+                <li id="number" class="invalid">At least one number (0-9)</li>
+                <li id="special" class="invalid">At least one special character (!@#$%^&*)</li>
+            </ul>
+            
+            <div class="input_box">
+                <input type="password" id="confirm_password" name="confirm_password" placeholder="Confirm Password" required>
+                <i class="fa fa-eye togglePassword" onclick="togglePassword('confirm_password', this)"></i>
+            </div>
+        </form>
+        <div class="auth_buttons">
+            <button type="button" onclick="registerUser()">Register</button>
+        </div>
+        <p>Already have an account? <a href="login.html">Login here</a></p>
+    </div>
+
+    <script src="assets/scripts/auth.js"></script>
+</body>
+</html>

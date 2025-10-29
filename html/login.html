@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <header class="title_section">
+        <img src="assets/images/Word chaos image.png" alt="Word Rescue" class="title_image">
+        <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    </header>
+    <h2>Login</h2>
+    <div class="authentication_container">
+        <form action="/login" method="POST" onsubmit="loginUser(); return false;">
+            <div class="input_box">
+                <input type="text" id="email" name="username_or_email" placeholder="Username or Email" required>
+            </div></br>
+            <div class="input_box">
+                <input type="password" id="login_password" name="password" placeholder="Password" required>
+                <i class="fa fa-eye togglePassword" onclick="togglePassword('login_password', this)"></i>
+            </div></br>
+        </form>
+        <div class="auth_buttons">
+            <button type="button" onclick="loginUser()">Login</button>
+        </div>
+        <p>Don't have an account? <a href="register.html">Register</a></p>
+    </div>
+        
+    <script src="assets/scripts/auth.js"></script>
+   
+    
+</body>
+</html>
